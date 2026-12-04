@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sahla - LibreOffice Test</title>
+</head>
+<body style="font-family:Arial;padding:40px">
+  <h2>LibreOffice WASM Test</h2>
+
+  <input type="file" id="file" accept=".docx">
+  <button id="convert">Convert to PDF</button>
+
+  <p id="status">Choose a Word document.</p>
+  <a id="download" style="display:none">Download PDF</a>
+
+  <script type="module">
+    import { convert } from "./libreoffice.js";
+
+    const fileInput = document.getElementById("file");
+    const button = document.getElementById("convert");
+    const status = document.getElementById("status");
+    const download = document.getElementById("download");
+
+    button.addEventListener("click", async () => {
+      const file = fileInput.files[0];
+
+      if (!file) {
+        status.textContent = "Please choose a DOCX file.";
+        return;
+      }
+
+      button.disabled = true;
+      download.style.display = "none";
+      status.textContent = "Starting LibreOffice...";
+
+      try {
+        if (typeof WebAssembly.Suspending !== "function") {
+          throw new Error("Your browser does not support WebAssembly JSPI.");
+        }
+
+        const bytes = await file.arrayBuffer();
+
+        status.textContent = "Converting document to PDF...";
+
+        const [pdf] = await convert([
+          { name: file.name, bytes }
+        ], "pdf");
+
+        const blob = new Blob([pdf.bytes], {
+          type: "application/pdf"
+        });
+
+        const url = URL.createObjectURL(blob);
+
+        download.href = url;
+        download.download = pdf.name;
+        download.textContent = "Download " + pdf.name;
+        download.style.display = "block";
+
+        status.textContent = "Conversion successful!";
+      } catch (error) {
+        console.error(error);
+        status.textContent = "Error: " + error.message;
+      } finally {
+        button.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
