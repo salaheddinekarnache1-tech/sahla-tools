@@ -1,4 +1,10 @@
 ﻿node_modules/
 .next/
-.libreoffice-wasm-temp/
-.env*
+out/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+.vercel/
+.DS_Store
