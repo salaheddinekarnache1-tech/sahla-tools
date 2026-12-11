@@ -18,7 +18,10 @@ export const metadata: Metadata = {
   description:
     "Sahla provides free online tools to convert, compress, merge, split and edit PDF files and images easily.",
   verification: {
-    google: "Nv1BjErX5B2vVslJgusHEICYqK1-XldrfUZ4FonPzuM",
+    google: [
+      "Nv1BjErX5B2vVslJgusHEICYqK1-XldrfUZ4FonPzuM",
+      "68P9u97kENHV60qZOY6tKOexzHjsvQ9w1ZZincLTIuQ",
+    ],
   },
 };
 
