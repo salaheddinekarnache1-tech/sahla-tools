@@ -124,6 +124,12 @@ const translations = {
 
     ctaButton: "استكشف الأدوات",
 
+    footerLinks: "روابط مهمة",
+    footerAbout: "من نحن",
+    footerContact: "اتصل بنا",
+    footerPrivacy: "سياسة الخصوصية",
+    footerTerms: "شروط الاستخدام",
+
     footerText: "كل الحقوق محفوظة.",
     footerTag: "البساطة تبدأ من هنا.",
 
@@ -251,6 +257,12 @@ const translations = {
 
     ctaButton: "Explore tools",
 
+    footerLinks: "Important Links",
+    footerAbout: "About Us",
+    footerContact: "Contact Us",
+    footerPrivacy: "Privacy Policy",
+    footerTerms: "Terms of Service",
+
     footerText: "All rights reserved.",
     footerTag: "Simplicity starts here.",
 
@@ -377,6 +389,12 @@ const translations = {
       "Découvrez les outils gratuits de Sahla et travaillez plus facilement.",
 
     ctaButton: "Découvrir les outils",
+
+    footerLinks: "Liens utiles",
+    footerAbout: "À propos",
+    footerContact: "Contact",
+    footerPrivacy: "Politique de confidentialité",
+    footerTerms: "Conditions d’utilisation",
 
     footerText: "Tous droits réservés.",
     footerTag: "La simplicité commence ici.",
@@ -1197,28 +1215,80 @@ export default function Home() {
       </section>
 
       {/* FOOTER */}
-      <footer className="border-t border-slate-200 bg-white px-5 py-9 lg:px-8">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 sm:flex-row">
-          <Link href="/" className="flex items-center gap-2">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-600 text-white">
-              <Icon name="merge" size={19} />
+      <footer className="border-t border-slate-200 bg-white px-5 py-10 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="grid gap-9 md:grid-cols-[1fr_auto] md:items-start">
+            {/* BRAND */}
+            <div>
+              <Link href="/" className="inline-flex items-center gap-3">
+                <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white shadow-lg shadow-indigo-100">
+                  <Icon name="merge" size={23} />
+                </div>
+
+                <span className="text-2xl font-black tracking-tight text-slate-800">
+                  Sahla<span className="text-indigo-600">.</span>
+                </span>
+              </Link>
+
+              <p className="mt-4 text-sm text-slate-500">
+                {t.footerTag}
+              </p>
             </div>
 
-            <span className="text-xl font-black text-slate-800">
-              Sahla<span className="text-indigo-600">.</span>
-            </span>
-          </Link>
+            {/* IMPORTANT LINKS */}
+            <div>
+              <h2 className="mb-4 text-sm font-extrabold text-slate-800">
+                {t.footerLinks}
+              </h2>
 
-          <p className="text-xs text-slate-400">
-            © 2026 Sahla. {t.footerText}
-          </p>
+              <nav
+                aria-label={t.footerLinks}
+                className="flex flex-wrap gap-x-6 gap-y-4 text-sm font-semibold text-slate-500"
+              >
+                <Link
+                  href="/about"
+                  className="transition hover:text-indigo-600"
+                >
+                  {t.footerAbout}
+                </Link>
 
-          <a
-            href="#tools"
-            className="text-xs font-semibold text-indigo-600 transition hover:text-indigo-800"
-          >
-            {t.footerTag} ✦
-          </a>
+                <Link
+                  href="/contact"
+                  className="transition hover:text-indigo-600"
+                >
+                  {t.footerContact}
+                </Link>
+
+                <Link
+                  href="/privacy-policy"
+                  className="transition hover:text-indigo-600"
+                >
+                  {t.footerPrivacy}
+                </Link>
+
+                <Link
+                  href="/terms"
+                  className="transition hover:text-indigo-600"
+                >
+                  {t.footerTerms}
+                </Link>
+              </nav>
+            </div>
+          </div>
+
+          {/* COPYRIGHT */}
+          <div className="mt-9 flex flex-col items-center justify-between gap-3 border-t border-slate-100 pt-6 text-center sm:flex-row">
+            <p className="text-xs text-slate-400">
+              © 2026 Sahla. {t.footerText}
+            </p>
+
+            <Link
+              href="#tools"
+              className="text-xs font-semibold text-indigo-600 transition hover:text-indigo-800"
+            >
+              {t.footerTag} ✦
+            </Link>
+          </div>
         </div>
       </footer>
     </main>
