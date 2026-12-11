@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   description:
     "Merge PDF files online for free with Sahla. Combine multiple PDF documents into one file, arrange their order, and download your merged PDF securely.",
   alternates: {
-    canonical: "https://sahla-tools.netlify.app/merge-pdf",
+    canonical: "https://sahla-tools.vercel.app/merge-pdf",
   },
   openGraph: {
     title: "Merge PDF Online Free | Sahla",
     description:
       "Combine multiple PDF files into one document online. Arrange your files and merge them easily with Sahla.",
-    url: "https://sahla-tools.netlify.app/merge-pdf",
+    url: "https://sahla-tools.vercel.app/merge-pdf",
     siteName: "Sahla",
     type: "website",
   },
