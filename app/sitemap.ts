@@ -1,7 +1,7 @@
 
 import type { MetadataRoute } from "next";
 
-const BASE_URL = "https://sahla-tools.netlify.app";
+const BASE_URL = "https://sahla-tools.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
