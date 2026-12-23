@@ -1,4 +1,3 @@
-
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
@@ -8,13 +7,13 @@ const nextConfig: NextConfig = {
     agentFeedback: true,
   },
 
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
+  webpack(config) {
+    config.resolve.conditionNames = [
+      ...(config.resolve.conditionNames ?? []),
+      "onnxruntime-web-use-extern-wasm",
+    ];
+
+    return config;
   },
 };
 
