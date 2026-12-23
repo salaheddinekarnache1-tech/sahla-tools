@@ -1,0 +1,42 @@
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/.gitignore b/.gitignore[m
+[1mindex b908d33..6d7e43d 100644[m
+[1m--- a/.gitignore[m
+[1m+++ b/.gitignore[m
+[36m@@ -8,3 +8,4 @@[m [mbuild/[m
+ .env.*.local[m
+ .vercel/[m
+ .DS_Store[m
+[32m+[m[32mpublic/lo/[m
+[1mdiff --git a/app/layout.tsx b/app/layout.tsx[m
+[1mindex 233bb63..c73251f 100644[m
+[1m--- a/app/layout.tsx[m
+[1m+++ b/app/layout.tsx[m
+[36m@@ -52,7 +52,7 @@[m [mexport const metadata: Metadata = {[m
+ export default function RootLayout({ children }: LayoutProps<"/">) {[m
+   return ([m
+     <html[m
+[31m-      lang="en"[m
+[32m+[m[32m      lang="ar"[m
+       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}[m
+     >[m
+       <body className="min-h-full flex flex-col">{children}</body>[m
+[1mdiff --git a/next.config.ts b/next.config.ts[m
+[1mindex bad166a..62ccc83 100644[m
+[1m--- a/next.config.ts[m
+[1m+++ b/next.config.ts[m
+[36m@@ -1,12 +1,11 @@[m
+[32m+[m
+ import type { NextConfig } from "next";[m
+ [m
+ const nextConfig: NextConfig = {[m
+[31m-  /* config options here */[m
+[32m+[m[32m  output: "export",[m
+   experimental: {[m
+     agentFeedback: true,[m
+   },[m
+[31m-  cacheComponents: true,[m
+[31m-  partialPrefetching: true,[m
+   turbopack: {[m
+     rules: {[m
+       "*.css": {[m
