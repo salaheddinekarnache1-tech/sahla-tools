@@ -1,20 +1,20 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sahla-tools.vercel.app/</loc></url>
-  <url><loc>https://sahla-tools.vercel.app/about</loc></url>
-  <url><loc>https://sahla-tools.vercel.app/contact</loc></url>
-  <url><loc>https://sahla-tools.vercel.app/privacy-policy</loc></url>
-  <url><loc>https://sahla-tools.vercel.app/terms</loc></url>
-  <url><loc>https://sahla-tools.vercel.app/compress-images</loc></url>
-  <url><loc>https://sahla-tools.vercel.app/convert-images</loc></url>
-  <url><loc>https://sahla-tools.vercel.app/images-to-pdf</loc></url>
-  <url><loc>https://sahla-tools.vercel.app/merge-pdf</loc></url>
-  <url><loc>https://sahla-tools.vercel.app/ocr</loc></url>
-  <url><loc>https://sahla-tools.vercel.app/pdf-compress</loc></url>
-  <url><loc>https://sahla-tools.vercel.app/qr-generator</loc></url>
-  <url><loc>https://sahla-tools.vercel.app/remove-background</loc></url>
-  <url><loc>https://sahla-tools.vercel.app/resize-images</loc></url>
-  <url><loc>https://sahla-tools.vercel.app/rotate-pdf</loc></url>
-  <url><loc>https://sahla-tools.vercel.app/split-pdf</loc></url>
-  <url><loc>https://sahla-tools.vercel.app/word-to-pdf</loc></url>
+  <url><loc>https://sahla-tools.netlify.app/</loc></url>
+  <url><loc>https://sahla-tools.netlify.app/about</loc></url>
+  <url><loc>https://sahla-tools.netlify.app/contact</loc></url>
+  <url><loc>https://sahla-tools.netlify.app/privacy-policy</loc></url>
+  <url><loc>https://sahla-tools.netlify.app/terms</loc></url>
+  <url><loc>https://sahla-tools.netlify.app/compress-images</loc></url>
+  <url><loc>https://sahla-tools.netlify.app/convert-images</loc></url>
+  <url><loc>https://sahla-tools.netlify.app/images-to-pdf</loc></url>
+  <url><loc>https://sahla-tools.netlify.app/merge-pdf</loc></url>
+  <url><loc>https://sahla-tools.netlify.app/ocr</loc></url>
+  <url><loc>https://sahla-tools.netlify.app/pdf-compress</loc></url>
+  <url><loc>https://sahla-tools.netlify.app/qr-generator</loc></url>
+  <url><loc>https://sahla-tools.netlify.app/remove-background</loc></url>
+  <url><loc>https://sahla-tools.netlify.app/resize-images</loc></url>
+  <url><loc>https://sahla-tools.netlify.app/rotate-pdf</loc></url>
+  <url><loc>https://sahla-tools.netlify.app/split-pdf</loc></url>
+  <url><loc>https://sahla-tools.netlify.app/word-to-pdf</loc></url>
 </urlset>

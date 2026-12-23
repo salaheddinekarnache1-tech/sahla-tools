@@ -1,4 +1,4 @@
 ﻿User-Agent: *
 Allow: /
 
-Sitemap: https://sahla-tools.vercel.app/sitemap.xml
+Sitemap: https://sahla-tools.netlify.app/sitemap.xml
