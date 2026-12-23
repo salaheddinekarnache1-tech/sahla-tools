@@ -1,20 +1,22 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+﻿@"
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sahla-tools.netlify.app/</loc></url>
-  <url><loc>https://sahla-tools.netlify.app/about</loc></url>
-  <url><loc>https://sahla-tools.netlify.app/contact</loc></url>
-  <url><loc>https://sahla-tools.netlify.app/privacy-policy</loc></url>
-  <url><loc>https://sahla-tools.netlify.app/terms</loc></url>
-  <url><loc>https://sahla-tools.netlify.app/compress-images</loc></url>
-  <url><loc>https://sahla-tools.netlify.app/convert-images</loc></url>
-  <url><loc>https://sahla-tools.netlify.app/images-to-pdf</loc></url>
-  <url><loc>https://sahla-tools.netlify.app/merge-pdf</loc></url>
-  <url><loc>https://sahla-tools.netlify.app/ocr</loc></url>
-  <url><loc>https://sahla-tools.netlify.app/pdf-compress</loc></url>
-  <url><loc>https://sahla-tools.netlify.app/qr-generator</loc></url>
-  <url><loc>https://sahla-tools.netlify.app/remove-background</loc></url>
-  <url><loc>https://sahla-tools.netlify.app/resize-images</loc></url>
-  <url><loc>https://sahla-tools.netlify.app/rotate-pdf</loc></url>
-  <url><loc>https://sahla-tools.netlify.app/split-pdf</loc></url>
-  <url><loc>https://sahla-tools.netlify.app/word-to-pdf</loc></url>
+  <url><loc>https://sahla-tools.pages.dev/</loc></url>
+  <url><loc>https://sahla-tools.pages.dev/about</loc></url>
+  <url><loc>https://sahla-tools.pages.dev/contact</loc></url>
+  <url><loc>https://sahla-tools.pages.dev/privacy-policy</loc></url>
+  <url><loc>https://sahla-tools.pages.dev/terms</loc></url>
+  <url><loc>https://sahla-tools.pages.dev/compress-images</loc></url>
+  <url><loc>https://sahla-tools.pages.dev/convert-images</loc></url>
+  <url><loc>https://sahla-tools.pages.dev/images-to-pdf</loc></url>
+  <url><loc>https://sahla-tools.pages.dev/merge-pdf</loc></url>
+  <url><loc>https://sahla-tools.pages.dev/ocr</loc></url>
+  <url><loc>https://sahla-tools.pages.dev/pdf-compress</loc></url>
+  <url><loc>https://sahla-tools.pages.dev/qr-generator</loc></url>
+  <url><loc>https://sahla-tools.pages.dev/remove-background</loc></url>
+  <url><loc>https://sahla-tools.pages.dev/resize-images</loc></url>
+  <url><loc>https://sahla-tools.pages.dev/rotate-pdf</loc></url>
+  <url><loc>https://sahla-tools.pages.dev/split-pdf</loc></url>
+  <url><loc>https://sahla-tools.pages.dev/word-to-pdf</loc></url>
 </urlset>
+"@ | Set-Content .\public\sitemap.xml -Encoding utf8

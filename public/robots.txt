@@ -1,4 +1,6 @@
-﻿User-Agent: *
+﻿@"
+User-agent: *
 Allow: /
 
-Sitemap: https://sahla-tools.netlify.app/sitemap.xml
+Sitemap: https://sahla-tools.pages.dev/sitemap.xml
+"@ | Set-Content .\public\robots.txt -Encoding utf8
