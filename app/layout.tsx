@@ -43,8 +43,8 @@ export const metadata: Metadata = {
 
   verification: {
     google: [
-      "Nv1BjErX5B2vVslJgusHEICYqK1-XldrfUZ4FonPzuM",
-      "68P9u97kENHV60qZOY6tKOexzHjsvQ9w1ZZincLTIuQ",
+      "_gq5dfngDmTgz8dnGiFikl0owVEiyp2D8YyKl3F9S2E",
+      
     ],
   },
 };
