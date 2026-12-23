@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   description:
     "Resize images online for free with Sahla. Change image width and height, maintain aspect ratio, and export images in JPG, PNG or WebP. Fast, easy and private browser-based image resizing.",
   alternates: {
-    canonical: "https://sahla-tools.vercel.app/resize-images",
+    canonical: "https://sahla-tools.pages.dev/resize-images",
   },
   openGraph: {
     title: "Resize Images Online Free | Sahla",
     description:
       "Easily resize JPG, PNG and WebP images. Set custom dimensions, preserve aspect ratio, choose your output format, and download resized images with Sahla.",
-    url: "https://sahla-tools.vercel.app/resize-images",
+    url: "https://sahla-tools.pages.dev/resize-images",
     siteName: "Sahla",
     type: "website",
   },

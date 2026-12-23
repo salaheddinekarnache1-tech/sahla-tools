@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   description:
     "Compress images online for free with Sahla. Reduce JPG, PNG and WebP image sizes, adjust image quality, and download smaller images. Fast, secure and browser-based image compression.",
   alternates: {
-    canonical: "https://sahla-tools.vercel.app/compress-images",
+    canonical: "https://sahla-tools.pages.dev/compress-images",
   },
   openGraph: {
     title: "Compress Images Online Free | Sahla",
     description:
       "Reduce image file sizes online. Compress JPG and PNG images to WebP or JPG, adjust quality, and download optimized images with Sahla.",
-    url: "https://sahla-tools.vercel.app/compress-images",
+    url: "https://sahla-tools.pages.dev/compress-images",
     siteName: "Sahla",
     type: "website",
   },

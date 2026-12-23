@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   description:
     "Read the terms and conditions for using Sahla's free online PDF and image tools, including acceptable use, file ownership, service availability and disclaimers.",
   alternates: {
-    canonical: "https://sahla-tools.vercel.app/terms",
+    canonical: "https://sahla-tools.pages.dev/terms",
   },
   openGraph: {
     title: "Terms of Service – Sahla",
     description:
       "Learn about the terms and conditions for using Sahla online tools.",
-    url: "https://sahla-tools.vercel.app/terms",
+    url: "https://sahla-tools.pages.dev/terms",
     siteName: "Sahla",
     type: "website",
   },

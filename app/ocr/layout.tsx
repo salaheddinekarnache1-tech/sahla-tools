@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   description:
     "Extract text from images online for free with Sahla OCR. Recognize Arabic, English and French text from JPG, PNG, WebP and BMP images. Edit, copy and download extracted text securely in your browser.",
   alternates: {
-    canonical: "https://sahla-tools.vercel.app/ocr",
+    canonical: "https://sahla-tools.pages.dev/ocr",
   },
   openGraph: {
     title: "Image to Text OCR Online Free | Sahla",
     description:
       "Convert images into editable text with free online OCR. Extract Arabic, English and French text, then copy or download your results with Sahla.",
-    url: "https://sahla-tools.vercel.app/ocr",
+    url: "https://sahla-tools.pages.dev/ocr",
     siteName: "Sahla",
     type: "website",
   },

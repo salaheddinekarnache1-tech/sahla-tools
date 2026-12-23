@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   description:
     "Learn about Sahla, a free online platform offering simple tools for PDF files, image editing, OCR and QR code generation.",
   alternates: {
-    canonical: "https://sahla-tools.vercel.app/about",
+    canonical: "https://sahla-tools.pages.dev/about",
   },
   openGraph: {
     title: "About Sahla",
     description:
       "Discover Sahla and its collection of free online PDF and image tools.",
-    url: "https://sahla-tools.vercel.app/about",
+    url: "https://sahla-tools.pages.dev/about",
     siteName: "Sahla",
     type: "website",
   },

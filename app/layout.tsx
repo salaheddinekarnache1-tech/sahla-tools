@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sahla-tools.vercel.app"),
+  metadataBase: new URL("https://sahla-tools.pages.dev"),
 
   title: "Sahla – Free Online PDF & Image Tools",
 

@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   description:
     "Rotate PDF pages online for free with Sahla. Turn pages left or right, rearrange their order, and download your updated PDF quickly and securely. No upload required.",
   alternates: {
-    canonical: "https://sahla-tools.vercel.app/rotate-pdf",
+    canonical: "https://sahla-tools.pages.dev/rotate-pdf",
   },
   openGraph: {
     title: "Rotate PDF Online Free | Sahla",
     description:
       "Easily rotate and rearrange PDF pages online for free. Adjust page orientation and order, then download your updated PDF with Sahla.",
-    url: "https://sahla-tools.vercel.app/rotate-pdf",
+    url: "https://sahla-tools.pages.dev/rotate-pdf",
     siteName: "Sahla",
     type: "website",
   },

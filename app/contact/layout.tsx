@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   description:
     "Contact Sahla for technical support, feedback, suggestions or general inquiries about our free online PDF and image tools.",
   alternates: {
-    canonical: "https://sahla-tools.vercel.app/contact",
+    canonical: "https://sahla-tools.pages.dev/contact",
   },
   openGraph: {
     title: "Contact Sahla",
     description:
       "Get in touch with Sahla for support, feedback and general inquiries.",
-    url: "https://sahla-tools.vercel.app/contact",
+    url: "https://sahla-tools.pages.dev/contact",
     siteName: "Sahla",
     type: "website",
   },

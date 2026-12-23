@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   description:
     "Read Sahla's privacy policy to understand how your information and files are handled when using our free online tools.",
   alternates: {
-    canonical: "https://sahla-tools.vercel.app/privacy-policy",
+    canonical: "https://sahla-tools.pages.dev/privacy-policy",
   },
   openGraph: {
     title: "Privacy Policy | Sahla",
     description:
       "Learn how Sahla handles your privacy, files, browser preferences and third-party services.",
-    url: "https://sahla-tools.vercel.app/privacy-policy",
+    url: "https://sahla-tools.pages.dev/privacy-policy",
     siteName: "Sahla",
     type: "website",
   },
